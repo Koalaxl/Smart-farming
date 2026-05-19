@@ -1,7 +1,6 @@
+// src/app/page.tsx
+import { redirect } from 'next/navigation';
+
 export default function Home() {
-  return (
-    <div className="bg-red-500 text-white text-4xl font-bold p-10">
-      Tailwind Works!
-    </div>
-  )
+  redirect('/login');
 }

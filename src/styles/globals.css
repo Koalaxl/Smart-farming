@@ -1,0 +1,103 @@
+/* =============================================
+   Smart Eco Farming - Global Styles & Tokens
+   =============================================
+   Edit CSS variables here to change the entire
+   app's color scheme and typography in one place.
+   ============================================= */
+
+:root {
+  /* --- Brand Colors --- */
+  --color-primary: #2d9e5f;
+  --color-primary-hover: #268a52;
+  --color-primary-light: #e8f5ee;
+  --color-primary-dark: #1e7042;
+
+  /* --- Neutral Colors --- */
+  --color-white: #ffffff;
+  --color-bg-page: #f0f7f2;
+  --color-bg-card: #ffffff;
+  --color-border: #e2e8ec;
+  --color-border-focus: #2d9e5f;
+
+  /* --- Text Colors --- */
+  --color-text-primary: #1a2e23;
+  --color-text-secondary: #5a7366;
+  --color-text-muted: #8fa89d;
+  --color-text-placeholder: #b0c4bb;
+
+  /* --- Feedback Colors --- */
+  --color-error: #e53e3e;
+  --color-success: #2d9e5f;
+
+  /* --- Typography --- */
+  --font-family-base: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+  --font-size-xs: 11px;
+  --font-size-sm: 13px;
+  --font-size-base: 14px;
+  --font-size-md: 15px;
+  --font-size-lg: 18px;
+  --font-size-xl: 22px;
+  --font-size-2xl: 28px;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* --- Spacing --- */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 24px;
+  --spacing-2xl: 32px;
+  --spacing-3xl: 48px;
+
+  /* --- Border Radius --- */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* --- Shadows --- */
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.08);
+  --shadow-button: 0 2px 8px rgba(45, 158, 95, 0.25);
+
+  /* --- Transitions --- */
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.2s ease;
+  --transition-slow: 0.3s ease;
+
+  /* --- Card Dimensions (from Figma spec) --- */
+  --card-width: 560px;
+  --card-padding-x: 32px;
+  --card-padding-y: 32px;
+  --card-gap: 24px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-base);
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-page);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
